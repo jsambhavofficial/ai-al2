@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "timestamp": "2026-10-27 11:37:26",
+    "total_execution_time_s": 248.11,
+    "evaluation_cohort_size": 6,
+    "model_generation_id": "gemini-3.5-flash-lite",
+    "verifier_model": "auto",
+    "is_mock_mode": false
+  },
+  "retrieval_benchmark": {
+    "Recall@1": 0.51,
+    "Recall@3": 0.6533,
+    "Recall@5": 0.7133,
+    "MRR": 0.5861,
+    "total_evaluated_claims": 300
+  },
+  "comparative_systems": {
+    "Baseline_A_Raw_Generation": {
+      "system_name": "Baseline A (Gemini Generation Only)",
+      "factual_error_rate": 0.3333,
+      "unsupported_claims_left_rate": 0.4,
+      "correction_success_rate": 0.0,
+      "avg_latency_s": 1.649,
+      "api_calls_per_query": 1.0
+    },
+    "Baseline_B_Metacognitive_Review": {
+      "system_name": "Baseline B (Generation + Metacognitive Review)",
+      "factual_error_rate": 0.3333,
+      "unsupported_claims_left_rate": 0.2667,
+      "hallucination_detection_rate": 0.8333,
+      "correction_success_rate": 0.0,
+      "avg_latency_s": 2.856,
+      "api_calls_per_query": 2.0
+    },
+    "Baseline_C_Verifier_Only": {
+      "system_name": "Baseline C (Evidence Retrieval + Trained Verifier)",
+      "claim_verification_accuracy": 0.1667,
+      "claim_verification_macro_f1": 0.0952,
+      "abstention_rate": 0.8333,
+      "avg_latency_s": 6.611,
+      "api_calls_per_query": 0.0
+    },
+    "Proposed_Method_D_Full_Pipeline": {
+      "system_name": "Proposed Method D (Full Pipeline)",
+      "factual_error_rate": 0.1333,
+      "correction_success_rate": 0.3333,
+      "incorrect_correction_rate": 0.3333,
+      "unsupported_claims_left_rate": 0.0,
+      "corrections_attempted": 6,
+      "avg_latency_s": 7.002,
+      "api_calls_per_query": 3.0
+    }
+  },
+  "ablations": {
+    "Method_D_wo_Metacognitive_Review": {
+      "system_name": "Ablation: Method D w/o Metacognitive Review",
+      "factual_error_rate": 0.1333,
+      "correction_success_rate": 0.3333,
+      "incorrect_correction_rate": 0.3333,
+      "unsupported_claims_left_rate": 0.0,
+      "corrections_attempted": 6,
+      "avg_latency_s": 4.972,
+      "api_calls_per_query": 2.0
+    },
+    "Method_D_wo_Verifier": {
+      "system_name": "Ablation: Method D w/o Verifier",
+      "factual_error_rate": 0.1333,
+      "correction_success_rate": 0.3333,
+      "incorrect_correction_rate": 0.3333,
+      "unsupported_claims_left_rate": 0.0,
+      "corrections_attempted": 6,
+      "avg_latency_s": 7.973,
+      "api_calls_per_query": 3.0
+    },
+    "Method_D_wo_Revision": {
+      "system_name": "Ablation: Method D w/o Revision",
+      "factual_error_rate": 0.2,
+      "correction_success_rate": 0.0,
+      "incorrect_correction_rate": 0.0,
+      "unsupported_claims_left_rate": 0.6667,
+      "corrections_attempted": 0,
+      "avg_latency_s": 4.632,
+      "api_calls_per_query": 2.0
+    }
+  }
+}

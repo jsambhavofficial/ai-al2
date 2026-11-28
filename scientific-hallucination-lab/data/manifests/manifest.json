@@ -1,0 +1,151 @@
+{
+  "dataset_name": "SciFact",
+  "paper_title": "Fact or Fiction: Verifying Scientific Claims",
+  "paper_citation": "Wadden et al., EMNLP 2020",
+  "official_urls": {
+    "tarball": "https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz",
+    "github": "https://github.com/allenai/scifact",
+    "huggingface": "https://huggingface.co/datasets/allenai/scifact"
+  },
+  "generated_at_utc": "2026-10-27T05:02:36.168014+00:00",
+  "archive": {
+    "filename": "data.tar.gz",
+    "relative_path": "raw\\data.tar.gz",
+    "size_bytes": 3115079,
+    "expected_size_bytes": 3115079,
+    "md5": "cb7da4d8609e30f2c7483b61aa447f7e",
+    "expected_md5": "cb7da4d8609e30f2c7483b61aa447f7e",
+    "sha256": "11c621288d41ac144d29b13b0f8503b3820b7d6e8b1f6ff24dff335c196d76be",
+    "verified": true
+  },
+  "files": {
+    "corpus": {
+      "relative_path": "corpus\\corpus.jsonl",
+      "size_bytes": 8307875,
+      "record_count": 5183,
+      "expected_record_count": 5183,
+      "sha256": "b8d6c89624cb2ed74dee8938effc4f5d8bd2086887880af8110d64be4ceade62",
+      "md5": "b49699b50599bf0f4701904d5a62119f",
+      "verified": true
+    },
+    "claims_train": {
+      "relative_path": "splits\\claims_train.jsonl",
+      "size_bytes": 175616,
+      "record_count": 809,
+      "expected_record_count": 809,
+      "sha256": "f4c8fa82d8bd0653a9cc8d61a6ea48c25eacea64e90af5dbf390ebb1b74372f0",
+      "md5": "4509c7de0506e106b5ce73f5bac145bc",
+      "verified": true
+    },
+    "claims_dev": {
+      "relative_path": "splits\\claims_dev.jsonl",
+      "size_bytes": 65007,
+      "record_count": 300,
+      "expected_record_count": 300,
+      "sha256": "86f0435d08fdb65d1aa41d1472684f57e6e71930626497bdf4d7a9ec1a632217",
+      "md5": "7ce5e03633b0ffc96cb283a27561074e",
+      "verified": true
+    },
+    "claims_test": {
+      "relative_path": "splits\\claims_test.jsonl",
+      "size_bytes": 33769,
+      "record_count": 300,
+      "expected_record_count": 300,
+      "sha256": "558930d75215c73f84a28fe538307d6d397c9de1ec7239514cf45f80d75d2ca3",
+      "md5": "9941f3880dc68b71148931f7613ea379",
+      "verified": true
+    },
+    "cv_fold_1_claims_dev_1": {
+      "relative_path": "splits\\cross_validation\\fold_1\\claims_dev_1.jsonl",
+      "size_bytes": 47736,
+      "record_count": 222,
+      "expected_record_count": null,
+      "sha256": "e30aaab11fbc94580514c83fe3778b76cac0b1b981f3fe941d7b4a33005e5653",
+      "md5": "49c6e43d7e56b173b8c9dff6fa768497",
+      "verified": true
+    },
+    "cv_fold_1_claims_train_1": {
+      "relative_path": "splits\\cross_validation\\fold_1\\claims_train_1.jsonl",
+      "size_bytes": 192887,
+      "record_count": 887,
+      "expected_record_count": null,
+      "sha256": "32922d3690b6e867589ed9c672c00115eea7295845c91d13747ef07fa6fb3996",
+      "md5": "326b740387a9dec7f514e1af74ee83f6",
+      "verified": true
+    },
+    "cv_fold_2_claims_dev_2": {
+      "relative_path": "splits\\cross_validation\\fold_2\\claims_dev_2.jsonl",
+      "size_bytes": 48999,
+      "record_count": 222,
+      "expected_record_count": null,
+      "sha256": "1db8e51cfa04f680ce6d256096ffe336ee74f1640f836e4d2bc0c711fb312f03",
+      "md5": "8213e10e766c10af69e92d9aae9c0590",
+      "verified": true
+    },
+    "cv_fold_2_claims_train_2": {
+      "relative_path": "splits\\cross_validation\\fold_2\\claims_train_2.jsonl",
+      "size_bytes": 191624,
+      "record_count": 887,
+      "expected_record_count": null,
+      "sha256": "6d8ad6881a7d50cd05aad1baf62d68d68ae3168fe5e3049549bc430ffd7f09a3",
+      "md5": "325efa09fc657ccfa34d239d2a969986",
+      "verified": true
+    },
+    "cv_fold_3_claims_dev_3": {
+      "relative_path": "splits\\cross_validation\\fold_3\\claims_dev_3.jsonl",
+      "size_bytes": 48594,
+      "record_count": 222,
+      "expected_record_count": null,
+      "sha256": "25f3b19510216350db45cfd469a7d8c6131f948c7ce70976f01d6126682ee745",
+      "md5": "5f7aaf7d665fff5c24cd9a1d58cd9b17",
+      "verified": true
+    },
+    "cv_fold_3_claims_train_3": {
+      "relative_path": "splits\\cross_validation\\fold_3\\claims_train_3.jsonl",
+      "size_bytes": 192029,
+      "record_count": 887,
+      "expected_record_count": null,
+      "sha256": "8b16b208d9b42cbf882d480531090b23025689077f78aee60b6434a73c8b3d8b",
+      "md5": "918b5916c478ba1b0645e4d48375375a",
+      "verified": true
+    },
+    "cv_fold_4_claims_dev_4": {
+      "relative_path": "splits\\cross_validation\\fold_4\\claims_dev_4.jsonl",
+      "size_bytes": 47912,
+      "record_count": 222,
+      "expected_record_count": null,
+      "sha256": "f6c91c02854739b476b145160c47beb9a123607da58b33b7ea240e0d51209142",
+      "md5": "2c3f70db46c66dd75ef427924e4b4214",
+      "verified": true
+    },
+    "cv_fold_4_claims_train_4": {
+      "relative_path": "splits\\cross_validation\\fold_4\\claims_train_4.jsonl",
+      "size_bytes": 192711,
+      "record_count": 887,
+      "expected_record_count": null,
+      "sha256": "11444b9365c72eb6b497dc1a068ad11fa691e5c94cab2249b8969430704f0608",
+      "md5": "93800e3ee7fd90b79a11d702f202c6ad",
+      "verified": true
+    },
+    "cv_fold_5_claims_dev_5": {
+      "relative_path": "splits\\cross_validation\\fold_5\\claims_dev_5.jsonl",
+      "size_bytes": 47382,
+      "record_count": 221,
+      "expected_record_count": null,
+      "sha256": "a210668e95a02d8b2b67f2592db517476e22d6175309e5d643f2bf01eed5c97b",
+      "md5": "adb926c1c4316521252eef28e09c638e",
+      "verified": true
+    },
+    "cv_fold_5_claims_train_5": {
+      "relative_path": "splits\\cross_validation\\fold_5\\claims_train_5.jsonl",
+      "size_bytes": 193241,
+      "record_count": 888,
+      "expected_record_count": null,
+      "sha256": "859ac5af4b2703d8feab737315b0d12c59d7cbc4c4265852a2c3f9dc93ef1177",
+      "md5": "83b8fede46a63b2caf9d8dbd49247a53",
+      "verified": true
+    }
+  },
+  "status": "READY",
+  "all_verified": true
+}

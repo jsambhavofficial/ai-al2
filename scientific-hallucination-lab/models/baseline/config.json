@@ -1,0 +1,18 @@
+{
+  "model_name": "tfidf_logistic_regression",
+  "model_version": "baseline_v1",
+  "trained_at_utc": "2026-10-27T05:17:05.470141+00:00",
+  "random_seed": 42,
+  "train_file": "C:\\Users\\user\\Desktop\\ai al2\\scientific-hallucination-lab\\data\\processed\\train_processed.jsonl",
+  "dev_file": "C:\\Users\\user\\Desktop\\ai al2\\scientific-hallucination-lab\\data\\processed\\dev_processed.jsonl",
+  "hyperparameters": {
+    "C": 5.0,
+    "class_weight": "balanced",
+    "sublinear_tf": true,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 10000
+  }
+}

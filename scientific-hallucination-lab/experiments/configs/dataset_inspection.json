@@ -1,0 +1,121 @@
+{
+  "generated_at_utc": "2026-10-27T05:10:22.859384+00:00",
+  "corpus": {
+    "total_abstracts": 5183,
+    "structured_count": 977,
+    "min_sentences": 3,
+    "max_sentences": 367,
+    "avg_sentences": 8.87
+  },
+  "splits": {
+    "train": {
+      "total_claims": 809,
+      "claim_level_distribution": {
+        "NOT_ENOUGH_INFO": 304,
+        "REFUTES": 173,
+        "SUPPORTS": 332
+      },
+      "claim_level_percentages": {
+        "NOT_ENOUGH_INFO": 37.58,
+        "REFUTES": 21.38,
+        "SUPPORTS": 41.04
+      },
+      "evidence_level_distribution": {
+        "CONTRADICT": 341,
+        "SUPPORT": 616
+      },
+      "claims_with_evidence": 505,
+      "claims_without_evidence": 304,
+      "multi_doc_claims_count": 37,
+      "multi_doc_claims_percentage": 4.57,
+      "multi_evidence_sets_count": 255,
+      "evidence_doc_distribution": {
+        "0": 304,
+        "1": 468,
+        "2": 20,
+        "3": 12,
+        "4": 5
+      },
+      "evidence_sets_distribution": {
+        "0": 304,
+        "1": 250,
+        "2": 151,
+        "3": 59,
+        "4": 27,
+        "5": 7,
+        "9": 2,
+        "7": 2,
+        "11": 1,
+        "6": 3,
+        "8": 3
+      },
+      "sentences_per_evidence": {
+        "min": 1,
+        "max": 4,
+        "avg": 1.07
+      }
+    },
+    "dev": {
+      "total_claims": 300,
+      "claim_level_distribution": {
+        "NOT_ENOUGH_INFO": 112,
+        "SUPPORTS": 124,
+        "REFUTES": 64
+      },
+      "claim_level_percentages": {
+        "NOT_ENOUGH_INFO": 37.33,
+        "SUPPORTS": 41.33,
+        "REFUTES": 21.33
+      },
+      "evidence_level_distribution": {
+        "SUPPORT": 216,
+        "CONTRADICT": 122
+      },
+      "claims_with_evidence": 188,
+      "claims_without_evidence": 112,
+      "multi_doc_claims_count": 10,
+      "multi_doc_claims_percentage": 3.33,
+      "multi_evidence_sets_count": 83,
+      "evidence_doc_distribution": {
+        "0": 112,
+        "1": 178,
+        "2": 4,
+        "4": 3,
+        "3": 2,
+        "5": 1
+      },
+      "evidence_sets_distribution": {
+        "0": 112,
+        "2": 49,
+        "1": 105,
+        "3": 20,
+        "4": 8,
+        "6": 2,
+        "8": 1,
+        "5": 1,
+        "11": 1,
+        "7": 1
+      },
+      "sentences_per_evidence": {
+        "min": 1,
+        "max": 3,
+        "avg": 1.08
+      }
+    }
+  },
+  "imbalance_analysis": {
+    "summary": "Class proportions are strictly preserved between train and dev splits (~41% SUPPORTS, ~37.5% NOT_ENOUGH_INFO, ~21.4% REFUTES). Imbalance is mild with REFUTES being the minority class.",
+    "train_supports_pct": 41.04,
+    "train_refutes_pct": 21.38,
+    "train_noinfo_pct": 37.58,
+    "dev_supports_pct": 41.33,
+    "dev_refutes_pct": 21.33,
+    "dev_noinfo_pct": 37.33
+  },
+  "leakage_status": {
+    "id_leakage": 0,
+    "train_dev_text_overlap_count": 2,
+    "train_test_text_overlap_count": 1,
+    "action": "Official split boundaries preserved. Known overlaps isolated during development evaluation."
+  }
+}

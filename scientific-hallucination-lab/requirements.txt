@@ -1,0 +1,48 @@
+# Scientific Hallucination Lab - Pinned Core Dependencies
+# Python >= 3.11
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+annotated-types==0.8.0
+certifi==2026.10.23
+charset-normalizer==3.5.2
+cloudpickle==3.1.2
+colorama==0.4.6
+filelock==3.32.3
+fsspec==2026.7.0
+huggingface-hub==2.3.0
+idna==3.20
+iniconfig==2.3.1
+jinja2==3.1.6
+joblib==1.6.0
+narwhals==2.27.1
+numpy==2.4.6
+pandas==3.1.0
+pluggy==1.7.0
+pydantic==2.14.1
+pydantic-core==2.50.1
+pygments==2.21.0
+pytest==9.1.1
+python-dateutil==3.0.0
+python-dotenv==1.2.4
+requests==2.34.2
+safetensors==0.8.0
+scikit-learn==1.9.1
+scipy==1.17.1
+six==1.17.0
+sympy==1.14.0
+threadpoolctl==3.7.0
+tokenizers==0.23.3
+torch==2.14.1+cpu
+tqdm==4.70.1
+transformers==5.21.0
+typing-extensions==4.16.0
+typing-inspection==0.4.4
+tzdata==2026.5
+urllib3==2.8.0
+
+# --- added: packages imported by the code that were missing from the original freeze ---
+streamlit>=1.40
+rank-bm25>=0.2.2
+google-genai>=1.0
+# NOTE: 'torch==2.14.1+cpu' above is a local-version pin that is not on PyPI. If `pip install -r` fails on that line,
+# install torch separately (pip install torch --index-url https://download.pytorch.org/whl/cpu) and remove the pin.

@@ -1,0 +1,60 @@
+{"claim": "The Eiffel Tower was completed in 1889.", "category": "general_knowledge", "split": "select"}
+{"claim": "Mount Everest is the highest mountain above sea level.", "category": "general_knowledge", "split": "test"}
+{"claim": "The Roman Empire in the West fell in 476 AD.", "category": "general_knowledge", "split": "select"}
+{"claim": "The Amazon is the largest river by discharge volume in the world.", "category": "general_knowledge", "split": "test"}
+{"claim": "Canberra is the capital city of Australia.", "category": "general_knowledge", "split": "select"}
+{"claim": "The printing press was introduced to Europe by Johannes Gutenberg.", "category": "general_knowledge", "split": "test"}
+{"claim": "The Great Wall of China is visible from the Moon with the naked eye.", "category": "general_knowledge", "split": "select"}
+{"claim": "Shakespeare wrote the tragedy Hamlet.", "category": "general_knowledge", "split": "test"}
+{"claim": "The Pacific Ocean is the largest ocean on Earth.", "category": "general_knowledge", "split": "select"}
+{"claim": "World War II ended in 1945.", "category": "general_knowledge", "split": "test"}
+{"claim": "The French Revolution began in 1789.", "category": "general_knowledge", "split": "select"}
+{"claim": "Brazil has won the football World Cup more times than any other nation.", "category": "general_knowledge", "split": "test"}
+{"claim": "Quicksort has an average time complexity of O(n log n).", "category": "computer_science", "split": "select"}
+{"claim": "TCP guarantees in-order delivery of packets.", "category": "computer_science", "split": "test"}
+{"claim": "Python lists are implemented as dynamic arrays.", "category": "computer_science", "split": "select"}
+{"claim": "A hash table offers constant average-time lookups.", "category": "computer_science", "split": "test"}
+{"claim": "The HTTP protocol is stateless by design.", "category": "computer_science", "split": "select"}
+{"claim": "Binary search requires the input array to be sorted.", "category": "computer_science", "split": "test"}
+{"claim": "Public-key cryptography uses a pair of mathematically linked keys.", "category": "computer_science", "split": "select"}
+{"claim": "Git stores snapshots of files rather than file differences.", "category": "computer_science", "split": "test"}
+{"claim": "Merge sort is a stable sorting algorithm.", "category": "computer_science", "split": "select"}
+{"claim": "SQL joins combine rows from two or more tables.", "category": "computer_science", "split": "test"}
+{"claim": "Garbage collection automatically reclaims memory that is no longer referenced.", "category": "computer_science", "split": "select"}
+{"claim": "Recursion requires a base case to terminate.", "category": "computer_science", "split": "test"}
+{"claim": "Water boils at a lower temperature at high altitude.", "category": "physics_chemistry_astronomy", "split": "select"}
+{"claim": "The Higgs boson was discovered at CERN in 2012.", "category": "physics_chemistry_astronomy", "split": "test"}
+{"claim": "Light travels faster in a vacuum than in glass.", "category": "physics_chemistry_astronomy", "split": "select"}
+{"claim": "Sodium chloride dissolves in water to form ions.", "category": "physics_chemistry_astronomy", "split": "test"}
+{"claim": "Jupiter is the largest planet in the Solar System.", "category": "physics_chemistry_astronomy", "split": "select"}
+{"claim": "Absolute zero is equal to minus 273.15 degrees Celsius.", "category": "physics_chemistry_astronomy", "split": "test"}
+{"claim": "Diamond and graphite are both made of carbon atoms.", "category": "physics_chemistry_astronomy", "split": "select"}
+{"claim": "A neutron star is the collapsed core of a massive star.", "category": "physics_chemistry_astronomy", "split": "test"}
+{"claim": "Sound cannot travel through a vacuum.", "category": "physics_chemistry_astronomy", "split": "select"}
+{"claim": "The speed of light in vacuum is about 300,000 kilometres per second.", "category": "physics_chemistry_astronomy", "split": "test"}
+{"claim": "Rust forms when iron reacts with oxygen and water.", "category": "physics_chemistry_astronomy", "split": "select"}
+{"claim": "Tides on Earth are caused mainly by the Moon's gravity.", "category": "physics_chemistry_astronomy", "split": "test"}
+{"claim": "The Federal Reserve sets a target for the federal funds rate.", "category": "economics_sports_culture", "split": "select"}
+{"claim": "Inflation is a sustained rise in the general price level.", "category": "economics_sports_culture", "split": "test"}
+{"claim": "A football match lasts ninety minutes in regular time.", "category": "economics_sports_culture", "split": "select"}
+{"claim": "The Olympic Games are held every four years.", "category": "economics_sports_culture", "split": "test"}
+{"claim": "Supply and demand determine prices in a competitive market.", "category": "economics_sports_culture", "split": "select"}
+{"claim": "Bitcoin transactions are recorded on a public blockchain.", "category": "economics_sports_culture", "split": "test"}
+{"claim": "A marathon is 42.195 kilometres long.", "category": "economics_sports_culture", "split": "select"}
+{"claim": "Impressionism emerged in France in the nineteenth century.", "category": "economics_sports_culture", "split": "test"}
+{"claim": "The euro is used by most member states of the eurozone.", "category": "economics_sports_culture", "split": "select"}
+{"claim": "Chess is played on a board of 64 squares.", "category": "economics_sports_culture", "split": "test"}
+{"claim": "Gross domestic product measures the value of goods and services produced in an economy.", "category": "economics_sports_culture", "split": "select"}
+{"claim": "The Beatles originated in Liverpool.", "category": "economics_sports_culture", "split": "test"}
+{"claim": "Baking soda reacts with acid to produce carbon dioxide gas.", "category": "everyday_misc", "split": "select"}
+{"claim": "A leap year has 366 days.", "category": "everyday_misc", "split": "test"}
+{"claim": "Concrete gains strength as it cures over time.", "category": "everyday_misc", "split": "select"}
+{"claim": "Electric cars use batteries to power an electric motor.", "category": "everyday_misc", "split": "test"}
+{"claim": "Solar panels convert sunlight into electricity.", "category": "everyday_misc", "split": "select"}
+{"claim": "Coffee beans are the seeds of the coffee plant's fruit.", "category": "everyday_misc", "split": "test"}
+{"claim": "Lightning is followed by thunder because of the rapid heating of air.", "category": "everyday_misc", "split": "select"}
+{"claim": "Wi-Fi uses radio waves to transmit data.", "category": "everyday_misc", "split": "test"}
+{"claim": "A kilowatt-hour is a unit of energy.", "category": "everyday_misc", "split": "select"}
+{"claim": "Bridges built with arches distribute load as compressive force.", "category": "everyday_misc", "split": "test"}
+{"claim": "Yeast ferments sugar to produce alcohol and carbon dioxide in bread dough.", "category": "everyday_misc", "split": "select"}
+{"claim": "Tires with deeper tread improve grip on wet roads.", "category": "everyday_misc", "split": "test"}

@@ -1,0 +1,61 @@
+# Python environment & cache
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing & Linting
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Environment Variables & Secrets (CRITICAL: Never commit keys)
+.env
+*.env
+*.env.*
+!.env.example
+secrets.json
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Large Model Checkpoints & Large Data Dumps (Keep reproducible code and scripts)
+models/**/*.bin
+models/**/*.pt
+models/**/*.safetensors
+models/**/*.onnx
+
+# Scratch scripts
+scratch/
+
+models/improved/engine.joblib
+models/improved/*.npz
