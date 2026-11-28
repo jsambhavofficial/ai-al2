@@ -1,0 +1,324 @@
+{
+  "model_type": "TF-IDF + Logistic Regression",
+  "model_version": "baseline_v1",
+  "evaluated_split": "dev",
+  "split_size": 452,
+  "macro_f1": 0.551,
+  "weighted_f1": 0.5374,
+  "accuracy": 0.5442,
+  "per_class": {
+    "SUPPORTS": {
+      "precision": 0.5373,
+      "recall": 0.5,
+      "f1": 0.518,
+      "support": 216
+    },
+    "REFUTES": {
+      "precision": 0.2049,
+      "recall": 0.2049,
+      "f1": 0.2049,
+      "support": 122
+    },
+    "NOT_ENOUGH_INFO": {
+      "precision": 0.876,
+      "recall": 0.9912,
+      "f1": 0.93,
+      "support": 114
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "SUPPORTS",
+      "REFUTES",
+      "NOT_ENOUGH_INFO"
+    ],
+    "matrix": [
+      [
+        108,
+        97,
+        11
+      ],
+      [
+        92,
+        25,
+        5
+      ],
+      [
+        1,
+        0,
+        113
+      ]
+    ]
+  },
+  "training_time_seconds": 1.376,
+  "inference_time_seconds": 0.326,
+  "sample_errors": [
+    {
+      "claim_id": 3,
+      "claim": "1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",
+      "true_label": "SUPPORTS",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.7347
+    },
+    {
+      "claim_id": 5,
+      "claim": "1/2000 in UK have abnormal PrP positivity.",
+      "true_label": "SUPPORTS",
+      "predicted_label": "REFUTES",
+      "confidence": 0.7514
+    },
+    {
+      "claim_id": 42,
+      "claim": "A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.",
+      "true_label": "REFUTES",
+      "predicted_label": "SUPPORTS",
+      "confidence": 0.7077
+    },
+    {
+      "claim_id": 42,
+      "claim": "A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.",
+      "true_label": "REFUTES",
+      "predicted_label": "SUPPORTS",
+      "confidence": 0.7333
+    },
+    {
+      "claim_id": 49,
+      "claim": "ADAR1 binds to Dicer to cleave pre-miRNA.",
+      "true_label": "SUPPORTS",
+      "predicted_label": "REFUTES",
+      "confidence": 0.3999
+    },
+    {
+      "claim_id": 51,
+      "claim": "ALDH1 expression is associated with better breast cancer outcomes.",
+      "true_label": "REFUTES",
+      "predicted_label": "SUPPORTS",
+      "confidence": 0.8138
+    },
+    {
+      "claim_id": 54,
+      "claim": "AMP-activated protein kinase (AMPK) activation increases inflammation-related fibrosis in the lungs.",
+      "true_label": "REFUTES",
+      "predicted_label": "SUPPORTS",
+      "confidence": 0.7722
+    },
+    {
+      "claim_id": 54,
+      "claim": "AMP-activated protein kinase (AMPK) activation increases inflammation-related fibrosis in the lungs.",
+      "true_label": "REFUTES",
+      "predicted_label": "SUPPORTS",
+      "confidence": 0.8209
+    },
+    {
+      "claim_id": 54,
+      "claim": "AMP-activated protein kinase (AMPK) activation increases inflammation-related fibrosis in the lungs.",
+      "true_label": "REFUTES",
+      "predicted_label": "SUPPORTS",
+      "confidence": 0.7935
+    },
+    {
+      "claim_id": 56,
+      "claim": "APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation causing GABA neuron degeneration.",
+      "true_label": "SUPPORTS",
+      "predicted_label": "REFUTES",
+      "confidence": 0.7558
+    },
+    {
+      "claim_id": 70,
+      "claim": "Activation of PPM1D suppresses p53 function.",
+      "true_label": "SUPPORTS",
+      "predicted_label": "REFUTES",
+      "confidence": 0.7508
+    },
+    {
+      "claim_id": 70,
+      "claim": "Activation of PPM1D suppresses p53 function.",
+      "true_label": "SUPPORTS",
+      "predicted_label": "REFUTES",
+      "confidence": 0.738
+    },
+    {
+      "claim_id": 113,
+      "claim": "Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.",
+      "true_label": "SUPPORTS",
+      "predicted_label": "REFUTES",
+      "confidence": 0.6632
+    },
+    {
+      "claim_id": 113,
+      "claim": "Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.",
+      "true_label": "SUPPORTS",
+      "predicted_label": "REFUTES",
+      "confidence": 0.6433
+    },
+    {
+      "claim_id": 115,
+      "claim": "Anthrax spores can be disposed of easily after they are dispersed.",
+      "true_label": "REFUTES",
+      "predicted_label": "SUPPORTS",
+      "confidence": 0.8342
+    }
+  ],
+  "sample_correct": [
+    {
+      "claim_id": 1,
+      "claim": "0-dimensional biomaterials show inductive properties.",
+      "true_label": "NOT_ENOUGH_INFO",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.8134
+    },
+    {
+      "claim_id": 3,
+      "claim": "1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",
+      "true_label": "SUPPORTS",
+      "predicted_label": "SUPPORTS",
+      "confidence": 0.4842
+    },
+    {
+      "claim_id": 13,
+      "claim": "5% of perinatal mortality is due to low birth weight.",
+      "true_label": "NOT_ENOUGH_INFO",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.8941
+    },
+    {
+      "claim_id": 36,
+      "claim": "A deficiency of vitamin B12 increases blood levels of homocysteine.",
+      "true_label": "NOT_ENOUGH_INFO",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.915
+    },
+    {
+      "claim_id": 36,
+      "claim": "A deficiency of vitamin B12 increases blood levels of homocysteine.",
+      "true_label": "NOT_ENOUGH_INFO",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.8701
+    },
+    {
+      "claim_id": 48,
+      "claim": "A total of 1,000 people in the UK are asymptomatic carriers of vCJD infection.",
+      "true_label": "REFUTES",
+      "predicted_label": "REFUTES",
+      "confidence": 0.6172
+    },
+    {
+      "claim_id": 49,
+      "claim": "ADAR1 binds to Dicer to cleave pre-miRNA.",
+      "true_label": "SUPPORTS",
+      "predicted_label": "SUPPORTS",
+      "confidence": 0.468
+    },
+    {
+      "claim_id": 50,
+      "claim": "AIRE is expressed in some skin tumors.",
+      "true_label": "SUPPORTS",
+      "predicted_label": "SUPPORTS",
+      "confidence": 0.7332
+    },
+    {
+      "claim_id": 53,
+      "claim": "ALDH1 expression is associated with poorer prognosis in breast cancer.",
+      "true_label": "SUPPORTS",
+      "predicted_label": "SUPPORTS",
+      "confidence": 0.7589
+    },
+    {
+      "claim_id": 57,
+      "claim": "APOE4 expression in iPSC-derived neurons increases AlphaBeta production and tau phosphorylation, delaying GABA neuron degeneration.",
+      "true_label": "REFUTES",
+      "predicted_label": "REFUTES",
+      "confidence": 0.7606
+    }
+  ],
+  "hyperparameters": {
+    "C": 5.0,
+    "class_weight": "balanced",
+    "sublinear_tf": true,
+    "ngram_range": [
+      1,
+      2
+    ],
+    "max_features": 10000
+  },
+  "tuning_history": [
+    {
+      "config": {
+        "C": 0.5,
+        "class_weight": "balanced",
+        "sublinear_tf": true,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 10000
+      },
+      "dev_macro_f1": 0.5221191416452496
+    },
+    {
+      "config": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "sublinear_tf": true,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 10000
+      },
+      "dev_macro_f1": 0.5369652254968598
+    },
+    {
+      "config": {
+        "C": 2.0,
+        "class_weight": "balanced",
+        "sublinear_tf": true,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 10000
+      },
+      "dev_macro_f1": 0.5503524772324108
+    },
+    {
+      "config": {
+        "C": 5.0,
+        "class_weight": "balanced",
+        "sublinear_tf": true,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 10000
+      },
+      "dev_macro_f1": 0.5509815988536837
+    },
+    {
+      "config": {
+        "C": 1.0,
+        "class_weight": null,
+        "sublinear_tf": true,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 10000
+      },
+      "dev_macro_f1": 0.519137949484818
+    },
+    {
+      "config": {
+        "C": 2.0,
+        "class_weight": null,
+        "sublinear_tf": true,
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 10000
+      },
+      "dev_macro_f1": 0.5166817271041672
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "alpha_target_false_abstain_on_in_scope": 0.05,
+  "n_calibration_in_scope": 809,
+  "n_off_topic_training_claims": 30,
+  "in_scope_dev_abstained": {
+    "rate": 0.0667,
+    "n": 300,
+    "ci95": [
+      0.044,
+      0.101
+    ]
+  },
+  "off_topic_test_abstained": {
+    "rate": 0.9,
+    "n": 30,
+    "ci95": [
+      0.744,
+      0.965
+    ]
+  },
+  "off_topic_test_by_category": {
+    "general_knowledge": "6/6",
+    "computer_science": "6/6",
+    "physics_chemistry_astronomy": "5/6",
+    "economics_sports_culture": "5/6",
+    "everyday_misc": "5/6"
+  },
+  "claim_level_dev_macro_f1_gate_on": 0.5638,
+  "claim_level_dev_macro_f1_gate_off": 0.5602,
+  "demo": [
+    {
+      "claim": "Quicksort has an average time complexity of O(n log n).",
+      "label": "NOT_ENOUGH_INFO",
+      "out_of_scope": false,
+      "status": "SUCCESS"
+    },
+    {
+      "claim": "Jupiter is the largest planet in the Solar System.",
+      "label": "NOT_ENOUGH_INFO",
+      "out_of_scope": true,
+      "status": "INSUFFICIENT_EVIDENCE"
+    },
+    {
+      "claim": "Vitamin D supplementation reduces the risk of fractures in older adults.",
+      "label": "REFUTES",
+      "out_of_scope": false,
+      "status": "SUCCESS"
+    }
+  ]
+}

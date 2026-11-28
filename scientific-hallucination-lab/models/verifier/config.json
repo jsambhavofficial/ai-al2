@@ -1,0 +1,21 @@
+{
+  "model_name": "cross-encoder/nli-deberta-v3-xsmall",
+  "model_type": "cross_encoder_nli",
+  "is_fine_tuned": false,
+  "device": "cpu",
+  "evaluated_at_utc": "2026-10-27T05:27:47.281627+00:00",
+  "license": "Apache-2.0",
+  "parameters": 70831107,
+  "label_mapping": {
+    "raw_nli_to_canonical": {
+      "0": "REFUTES",
+      "1": "SUPPORTS",
+      "2": "NOT_ENOUGH_INFO"
+    },
+    "canonical_to_raw_nli": {
+      "REFUTES": 0,
+      "SUPPORTS": 1,
+      "NOT_ENOUGH_INFO": 2
+    }
+  }
+}

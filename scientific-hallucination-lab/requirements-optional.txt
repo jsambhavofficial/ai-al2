@@ -1,0 +1,4 @@
+# Optional components (the classical improved engine needs none of these).
+# Fine-tuning (src/finetune_nli.py), MedCPT (src/dense_medcpt.py) use torch + transformers from requirements.txt.
+# MiniCheck grounding scorer (src/minicheck_scorer.py):
+minicheck @ git+https://github.com/Liyan06/MiniCheck.git@main

@@ -1,0 +1,110 @@
+{
+  "protocol": "fit on SciFact train; hyper-parameters chosen by grouped CV on train; dev used once for these numbers",
+  "model_version": "improved_hybrid_ltr_gbm_v2",
+  "medcpt_dense_features": false,
+  "retrieval_dev_300_claims": {
+    "Recall@1": 0.5767,
+    "Recall@3": 0.76,
+    "Recall@5": 0.81,
+    "Recall@10": 0.8533,
+    "MRR@5": 0.6693,
+    "n_claims": 300
+  },
+  "verifier_dev_realistic_inputs_per_paper": {
+    "all_dev_pairs": {
+      "n_pairs": 452,
+      "macro_f1": 0.6195,
+      "accuracy": 0.6372,
+      "f1_supports": 0.6991,
+      "f1_refutes": 0.4786,
+      "f1_not_enough_info": 0.6807
+    },
+    "papers_seen_in_train": {
+      "n_pairs": 287,
+      "macro_f1": 0.684,
+      "accuracy": 0.6864,
+      "f1_supports": 0.7126,
+      "f1_refutes": 0.561,
+      "f1_not_enough_info": 0.7785
+    },
+    "papers_never_seen_in_train": {
+      "n_pairs": 165,
+      "macro_f1": 0.4936,
+      "accuracy": 0.5515,
+      "f1_supports": 0.6784,
+      "f1_refutes": 0.2857,
+      "f1_not_enough_info": 0.5169
+    },
+    "confusion_matrix_rows_true_cols_pred[S,R,NEI]": [
+      [
+        151,
+        44,
+        21
+      ],
+      [
+        44,
+        56,
+        22
+      ],
+      [
+        21,
+        12,
+        81
+      ]
+    ]
+  },
+  "claim_level_dev_end_to_end": {
+    "n_claims": 300,
+    "n_pairs": 300,
+    "macro_f1": 0.5602,
+    "accuracy": 0.58,
+    "f1_supports": 0.6111,
+    "f1_refutes": 0.3822,
+    "f1_not_enough_info": 0.6872,
+    "confusion_matrix_rows_true_cols_pred[S,R,NEI]": [
+      [
+        66,
+        37,
+        21
+      ],
+      [
+        18,
+        30,
+        16
+      ],
+      [
+        8,
+        26,
+        78
+      ]
+    ],
+    "conformal_gate_on_dev": {
+      "alpha=0.05": {
+        "threshold": 0.6381,
+        "false_acceptance_rate_on_REFUTES_claims": 0.0,
+        "acceptance_rate_on_SUPPORTS_claims": 0.0806,
+        "acceptance_rate_on_NEI_claims": 0.0,
+        "n_refutes": 64,
+        "n_supports": 124
+      },
+      "alpha=0.1": {
+        "threshold": 0.6012,
+        "false_acceptance_rate_on_REFUTES_claims": 0.0312,
+        "acceptance_rate_on_SUPPORTS_claims": 0.121,
+        "acceptance_rate_on_NEI_claims": 0.0,
+        "n_refutes": 64,
+        "n_supports": 124
+      },
+      "alpha=0.2": {
+        "threshold": 0.5317,
+        "false_acceptance_rate_on_REFUTES_claims": 0.1406,
+        "acceptance_rate_on_SUPPORTS_claims": 0.2581,
+        "acceptance_rate_on_NEI_claims": 0.0089,
+        "n_refutes": 64,
+        "n_supports": 124
+      }
+    }
+  },
+  "aggregator_cv_macro_f1_on_train_oof": 0.5315,
+  "train_seconds": 221.6
+}

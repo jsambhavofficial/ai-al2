@@ -1,0 +1,309 @@
+{
+  "overall_status": "PASS_WITH_WARNINGS",
+  "audit_metadata": {
+    "audit_timestamp": "2026-10-27 06:20:21 UTC",
+    "audited_folder_path": "C:\\Users\\user\\Desktop\\ai al2\\scientific-hallucination-lab\\data",
+    "overall_status": "PASS_WITH_WARNINGS",
+    "is_ready_for_training": true,
+    "official_sources": [
+      "https://github.com/allenai/scifact",
+      "https://huggingface.co/datasets/allenai/scifact",
+      "https://scifact.s3-us-west-2.amazonaws.com/release/latest/data.tar.gz"
+    ]
+  },
+  "discovered_scifact_directories": [
+    {
+      "path": "C:\\Users\\user\\Desktop\\ai al2\\scientific-hallucination-lab\\data\\corpus",
+      "has_corpus": true,
+      "has_train": false,
+      "has_tarball": false,
+      "has_scripts": false,
+      "is_dataset_dir": false,
+      "is_code_repo": false,
+      "file_count": 1,
+      "files_present": [
+        "corpus.jsonl"
+      ]
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\ai al2\\scientific-hallucination-lab\\data\\raw",
+      "has_corpus": false,
+      "has_train": false,
+      "has_tarball": true,
+      "has_scripts": false,
+      "is_dataset_dir": false,
+      "is_code_repo": false,
+      "file_count": 1,
+      "files_present": [
+        "data.tar.gz"
+      ]
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\ai al2\\scientific-hallucination-lab\\data\\raw\\extracted\\data",
+      "has_corpus": true,
+      "has_train": true,
+      "has_tarball": false,
+      "has_scripts": false,
+      "is_dataset_dir": true,
+      "is_code_repo": false,
+      "file_count": 4,
+      "files_present": [
+        "claims_dev.jsonl",
+        "claims_test.jsonl",
+        "claims_train.jsonl",
+        "corpus.jsonl"
+      ]
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\ai al2\\scientific-hallucination-lab\\data\\splits",
+      "has_corpus": false,
+      "has_train": true,
+      "has_tarball": false,
+      "has_scripts": false,
+      "is_dataset_dir": false,
+      "is_code_repo": false,
+      "file_count": 3,
+      "files_present": [
+        "claims_dev.jsonl",
+        "claims_test.jsonl",
+        "claims_train.jsonl"
+      ]
+    },
+    {
+      "path": "C:\\Users\\user\\Desktop\\ai al2\\scifact-master\\scifact-master\\script",
+      "has_corpus": false,
+      "has_train": false,
+      "has_tarball": false,
+      "has_scripts": true,
+      "is_dataset_dir": false,
+      "is_code_repo": true,
+      "file_count": 6,
+      "files_present": [
+        "download-data.sh",
+        "download-model.sh",
+        "label-prediction.sh",
+        "pipeline.sh",
+        "rationale-selection.sh",
+        "verify_covid.py"
+      ]
+    }
+  ],
+  "inventory": {
+    "corpus": {
+      "filename": "corpus.jsonl",
+      "relative_path": "data\\corpus\\corpus.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\ai al2\\scientific-hallucination-lab\\data\\corpus\\corpus.jsonl",
+      "exists": true,
+      "size_bytes": 8307875,
+      "format": "JSONL",
+      "required": true,
+      "is_empty": false
+    },
+    "claims_train": {
+      "filename": "claims_train.jsonl",
+      "relative_path": "data\\splits\\claims_train.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\ai al2\\scientific-hallucination-lab\\data\\splits\\claims_train.jsonl",
+      "exists": true,
+      "size_bytes": 175616,
+      "format": "JSONL",
+      "required": true,
+      "is_empty": false
+    },
+    "claims_dev": {
+      "filename": "claims_dev.jsonl",
+      "relative_path": "data\\splits\\claims_dev.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\ai al2\\scientific-hallucination-lab\\data\\splits\\claims_dev.jsonl",
+      "exists": true,
+      "size_bytes": 65007,
+      "format": "JSONL",
+      "required": true,
+      "is_empty": false
+    },
+    "claims_test": {
+      "filename": "claims_test.jsonl",
+      "relative_path": "data\\splits\\claims_test.jsonl",
+      "absolute_path": "C:\\Users\\user\\Desktop\\ai al2\\scientific-hallucination-lab\\data\\splits\\claims_test.jsonl",
+      "exists": true,
+      "size_bytes": 33769,
+      "format": "JSONL",
+      "required": true,
+      "is_empty": false
+    }
+  },
+  "record_counts": {
+    "corpus": 5183,
+    "train": 809,
+    "dev": 300,
+    "test": 300
+  },
+  "counts_comparison": {
+    "corpus": {
+      "actual": 5183,
+      "expected": 5183,
+      "matches": true
+    },
+    "train": {
+      "actual": 809,
+      "expected": 809,
+      "matches": true
+    },
+    "dev": {
+      "actual": 300,
+      "expected": 300,
+      "matches": true
+    },
+    "test": {
+      "actual": 300,
+      "expected": 300,
+      "matches": true
+    }
+  },
+  "parsing_details": {
+    "corpus": {
+      "exists": true,
+      "raw_lines_count": 5183,
+      "valid_records_count": 5183,
+      "invalid_records_count": 0,
+      "empty_lines_count": 0,
+      "malformed_errors": [],
+      "duplicate_ids": [],
+      "duplicate_texts": [
+        "summary",
+        "corresponding author:"
+      ]
+    },
+    "train": {
+      "exists": true,
+      "raw_lines_count": 809,
+      "valid_records_count": 809,
+      "invalid_records_count": 0,
+      "empty_lines_count": 0,
+      "malformed_errors": [],
+      "duplicate_ids": [],
+      "duplicate_texts": [
+        "adult tissue-resident macrophages are seeded before birth.",
+        "adult tissue-resident macrophages stem from the embryonal yolk sac and fetal liver."
+      ]
+    },
+    "dev": {
+      "exists": true,
+      "raw_lines_count": 300,
+      "valid_records_count": 300,
+      "invalid_records_count": 0,
+      "empty_lines_count": 0,
+      "malformed_errors": [],
+      "duplicate_ids": [],
+      "duplicate_texts": []
+    },
+    "test": {
+      "exists": true,
+      "raw_lines_count": 300,
+      "valid_records_count": 300,
+      "invalid_records_count": 0,
+      "empty_lines_count": 0,
+      "malformed_errors": [],
+      "duplicate_ids": [],
+      "duplicate_texts": [
+        "hematopoietic progenitor cells are never susceptible to hiv-1 infection ex vivo.",
+        "obesity decreases life expectancy.",
+        "obesity prolongs life expectancy."
+      ]
+    }
+  },
+  "referential_integrity": {
+    "train": {
+      "split_name": "train",
+      "total_records": 809,
+      "claims_with_evidence": 505,
+      "claims_without_evidence": 304,
+      "claim_level_labels": {
+        "NOT_ENOUGH_INFO": 304,
+        "CONTRADICT": 173,
+        "SUPPORT": 332
+      },
+      "evidence_instance_labels": {
+        "CONTRADICT": 341,
+        "SUPPORT": 616
+      },
+      "missing_evidence_docs": [],
+      "missing_cited_docs": [],
+      "out_of_bounds_sentences_count": 0,
+      "out_of_bounds_sentences_samples": [],
+      "unrecognized_labels": [],
+      "integrity_passed": true
+    },
+    "dev": {
+      "split_name": "dev",
+      "total_records": 300,
+      "claims_with_evidence": 188,
+      "claims_without_evidence": 112,
+      "claim_level_labels": {
+        "NOT_ENOUGH_INFO": 112,
+        "SUPPORT": 124,
+        "CONTRADICT": 64
+      },
+      "evidence_instance_labels": {
+        "SUPPORT": 216,
+        "CONTRADICT": 122
+      },
+      "missing_evidence_docs": [],
+      "missing_cited_docs": [],
+      "out_of_bounds_sentences_count": 0,
+      "out_of_bounds_sentences_samples": [],
+      "unrecognized_labels": [],
+      "integrity_passed": true
+    }
+  },
+  "leakage_and_overlap": {
+    "id_overlaps": {
+      "train_vs_dev": [],
+      "train_vs_test": [],
+      "dev_vs_test": []
+    },
+    "cross_text_overlap_counts": {
+      "train_vs_dev": 2,
+      "train_vs_test": 1,
+      "dev_vs_test": 0
+    },
+    "cross_text_overlap": {
+      "train_vs_dev": [
+        {
+          "claim_text": "obesity decreases life quality.",
+          "train_id": 871,
+          "dev_id": 870
+        },
+        {
+          "claim_text": "there is no association between hnf4a mutations and diabetes risks.",
+          "train_id": 1291,
+          "dev_id": 1292
+        }
+      ],
+      "train_vs_test": [
+        {
+          "claim_text": "adult tissue-resident macrophages possess a self-renewing capacity.",
+          "train_id": 88,
+          "test_id": 87
+        }
+      ],
+      "dev_vs_test": []
+    },
+    "leakage_passed": true
+  },
+  "verifier_suitability": {
+    "task_supported": "3-way scientific claim verification (SUPPORT, CONTRADICT, NOT ENOUGH INFO)",
+    "claim_evidence_table_generation": "Supported (1,287 train pairs, 452 dev pairs)",
+    "baseline_tfidf_logreg_suitability": "Suitable (word n-grams, balanced class weights)",
+    "pretrained_nli_suitability": "Suitable (Cross-Encoder DeBERTa-v3 evaluates claim-evidence pairs)",
+    "retrieval_suitability": "Suitable (BM25 over 5,183 abstracts)",
+    "documented_limitations": [
+      "Official test split ('claims_test.jsonl') is unlabeled; quantitative test accuracy requires leaderboard submission.",
+      "Class imbalance across pairs (~41% Support, ~37.5% NoInfo, ~21.4% Refutes).",
+      "Corpus limited to 5,183 biomedical abstracts; questions outside domain return INSUFFICIENT_EVIDENCE."
+    ]
+  },
+  "critical_errors": [],
+  "warnings": [
+    "Test split ('claims_test.jsonl') contains 300 claims intentionally distributed without labels. Quantitative evaluation requires dev split or official leaderboard submission.",
+    "Official SciFact dataset contains 2 exact text overlap(s) between train and dev splits (official artifact preserved without alteration)."
+  ]
+}

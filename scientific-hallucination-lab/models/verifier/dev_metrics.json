@@ -1,0 +1,264 @@
+{
+  "model_name": "cross-encoder/nli-deberta-v3-xsmall",
+  "model_type": "Pretrained Cross-Encoder NLI (Zero-Shot Transfer)",
+  "is_fine_tuned": false,
+  "architecture": "microsoft/deberta-v3-xsmall",
+  "parameters": 70831107,
+  "license": "Apache-2.0",
+  "evaluated_split": "dev_processed",
+  "split_size": 452,
+  "macro_f1": 0.5227,
+  "weighted_f1": 0.5072,
+  "accuracy": 0.5133,
+  "per_class": {
+    "SUPPORTS": {
+      "precision": 0.9403,
+      "recall": 0.2917,
+      "f1": 0.4452,
+      "support": 216
+    },
+    "REFUTES": {
+      "precision": 0.6496,
+      "recall": 0.623,
+      "f1": 0.636,
+      "support": 122
+    },
+    "NOT_ENOUGH_INFO": {
+      "precision": 0.347,
+      "recall": 0.8158,
+      "f1": 0.4869,
+      "support": 114
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "SUPPORTS",
+      "REFUTES",
+      "NOT_ENOUGH_INFO"
+    ],
+    "matrix": [
+      [
+        63,
+        20,
+        133
+      ],
+      [
+        4,
+        76,
+        42
+      ],
+      [
+        0,
+        21,
+        93
+      ]
+    ]
+  },
+  "runtime_seconds": 155.78,
+  "latency_ms_per_pair": 344.64,
+  "pairs_per_second": 2.9,
+  "sample_errors": [
+    {
+      "claim_id": 3,
+      "claim": "1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",
+      "evidence_snippet": "We propose as an alternative explanation that variants much less common than the associated one may create \"synthetic as...",
+      "true_label": "SUPPORTS",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.9942
+    },
+    {
+      "claim_id": 3,
+      "claim": "1,000 genomes project enables mapping of genetic sequence variation consisting of rare variants with larger penetrance effects than common variants.",
+      "evidence_snippet": "In conclusion, uncommon or rare genetic variants can easily create synthetic associations that are credited to common va...",
+      "true_label": "SUPPORTS",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.997
+    },
+    {
+      "claim_id": 5,
+      "claim": "1/2000 in UK have abnormal PrP positivity.",
+      "evidence_snippet": "RESULTS Of the 32,441 appendix samples 16 were positive for abnormal PrP, indicating an overall prevalence of 493 per mi...",
+      "true_label": "SUPPORTS",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.9835
+    },
+    {
+      "claim_id": 48,
+      "claim": "A total of 1,000 people in the UK are asymptomatic carriers of vCJD infection.",
+      "evidence_snippet": "RESULTS Of the 32,441 appendix samples 16 were positive for abnormal PrP, indicating an overall prevalence of 493 per mi...",
+      "true_label": "REFUTES",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.7808
+    },
+    {
+      "claim_id": 49,
+      "claim": "ADAR1 binds to Dicer to cleave pre-miRNA.",
+      "evidence_snippet": "In this study, we investigated the interaction of the RNA editing mechanism with the RNA interference (RNAi) machinery a...",
+      "true_label": "SUPPORTS",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.9624
+    },
+    {
+      "claim_id": 70,
+      "claim": "Activation of PPM1D suppresses p53 function.",
+      "evidence_snippet": "PPM1D mutations were mutually exclusive with TP53 mutations in BSG and attenuated p53 activation in vitro. PPM1D mutatio...",
+      "true_label": "SUPPORTS",
+      "predicted_label": "REFUTES",
+      "confidence": 0.514
+    },
+    {
+      "claim_id": 72,
+      "claim": "Activator-inhibitor pairs are provided dorsally by Admpchordin.",
+      "evidence_snippet": "Embryos have the ability to self-regulate and regenerate normal structures after being sectioned in half. How is such a ...",
+      "true_label": "NOT_ENOUGH_INFO",
+      "predicted_label": "REFUTES",
+      "confidence": 0.9451
+    },
+    {
+      "claim_id": 113,
+      "claim": "Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.",
+      "evidence_snippet": "Although ACE inhibitor therapy usually improves renal blood flow (RBF) and sodium excretion rates in CHF and reduces the...",
+      "true_label": "SUPPORTS",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.6838
+    },
+    {
+      "claim_id": 113,
+      "claim": "Angiotensin converting enzyme inhibitors are associated with increased risk for functional renal insufficiency.",
+      "evidence_snippet": "Understanding the pathophysiological mechanisms and the common risk factors for ACE inhibitor\u2013induced functional ARF is ...",
+      "true_label": "SUPPORTS",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.9963
+    },
+    {
+      "claim_id": 115,
+      "claim": "Anthrax spores can be disposed of easily after they are dispersed.",
+      "evidence_snippet": "More than 80% of the B anthracis particles collected on stationary monitors were within an alveolar respirable size rang...",
+      "true_label": "REFUTES",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.961
+    },
+    {
+      "claim_id": 118,
+      "claim": "Antibiotic induced alterations in the gut microbiome reduce resistance against Clostridium difficile",
+      "evidence_snippet": "Our results indicate that antibiotic-mediated alteration of the gut microbiome converts the global metabolic profile to ...",
+      "true_label": "SUPPORTS",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.9057
+    },
+    {
+      "claim_id": 129,
+      "claim": "Articles published in open access format are less likely to be cited than traditional journals.",
+      "evidence_snippet": "They are twice as likely to be cited 4 to 10 months after publication and almost three times as likely between 10 and 16...",
+      "true_label": "REFUTES",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.9909
+    },
+    {
+      "claim_id": 130,
+      "claim": "Articles published in open access format are more likely to be cited than traditional journals.",
+      "evidence_snippet": "It provides robust evidence that open-access articles (OA articles) are more immediately recognized and cited than non-O...",
+      "true_label": "SUPPORTS",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.869
+    },
+    {
+      "claim_id": 130,
+      "claim": "Articles published in open access format are more likely to be cited than traditional journals.",
+      "evidence_snippet": "They are twice as likely to be cited 4 to 10 months after publication and almost three times as likely between 10 and 16...",
+      "true_label": "SUPPORTS",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.9937
+    },
+    {
+      "claim_id": 130,
+      "claim": "Articles published in open access format are more likely to be cited than traditional journals.",
+      "evidence_snippet": "Moreover, although the evidence from the current analysis argues most strongly for a time advantage in citation for OA a...",
+      "true_label": "SUPPORTS",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.8678
+    }
+  ],
+  "sample_correct": [
+    {
+      "claim_id": 1,
+      "claim": "0-dimensional biomaterials show inductive properties.",
+      "evidence_snippet": "Nanotechnologies are emerging platforms that could be useful in measuring, understanding, and manipulating stem cells. E...",
+      "true_label": "NOT_ENOUGH_INFO",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.9196
+    },
+    {
+      "claim_id": 13,
+      "claim": "5% of perinatal mortality is due to low birth weight.",
+      "evidence_snippet": "CONTEXT One key target of the United Nations Millennium Development goals is to reduce the prevalence of underweight amo...",
+      "true_label": "NOT_ENOUGH_INFO",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.993
+    },
+    {
+      "claim_id": 36,
+      "claim": "A deficiency of vitamin B12 increases blood levels of homocysteine.",
+      "evidence_snippet": "BACKGROUND Homocysteine is a risk factor for coronary artery disease (CAD), although a causal relation remains to be pro...",
+      "true_label": "NOT_ENOUGH_INFO",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.9909
+    },
+    {
+      "claim_id": 36,
+      "claim": "A deficiency of vitamin B12 increases blood levels of homocysteine.",
+      "evidence_snippet": "BACKGROUND Lowering serum homocysteine levels with folic acid is expected to reduce mortality from ischemic heart diseas...",
+      "true_label": "NOT_ENOUGH_INFO",
+      "predicted_label": "NOT_ENOUGH_INFO",
+      "confidence": 0.7131
+    },
+    {
+      "claim_id": 42,
+      "claim": "A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.",
+      "evidence_snippet": "Individuals homozygous for alpha(+)-thalassaemia have microcytosis and an increased erythrocyte count. We estimated that...",
+      "true_label": "REFUTES",
+      "predicted_label": "REFUTES",
+      "confidence": 0.9946
+    },
+    {
+      "claim_id": 42,
+      "claim": "A high microerythrocyte count raises vulnerability to severe anemia in homozygous alpha (+)- thalassemia trait subjects.",
+      "evidence_snippet": "CONCLUSIONS The increased erythrocyte count and microcytosis in children homozygous for alpha(+)-thalassaemia may contri...",
+      "true_label": "REFUTES",
+      "predicted_label": "REFUTES",
+      "confidence": 0.9911
+    },
+    {
+      "claim_id": 49,
+      "claim": "ADAR1 binds to Dicer to cleave pre-miRNA.",
+      "evidence_snippet": "Most importantly, ADAR1 increases the maximum rate (Vmax) of pre-microRNA (miRNA) cleavage by Dicer and facilitates load...",
+      "true_label": "SUPPORTS",
+      "predicted_label": "SUPPORTS",
+      "confidence": 0.9599
+    },
+    {
+      "claim_id": 50,
+      "claim": "AIRE is expressed in some skin tumors.",
+      "evidence_snippet": "We report that autoimmune regulator (Aire), a transcriptional regulator, is inducibly expressed in human and mouse tumor...",
+      "true_label": "SUPPORTS",
+      "predicted_label": "SUPPORTS",
+      "confidence": 0.8966
+    },
+    {
+      "claim_id": 51,
+      "claim": "ALDH1 expression is associated with better breast cancer outcomes.",
+      "evidence_snippet": "In a series of 577 breast carcinomas, expression of ALDH1 detected by immunostaining correlated with poor prognosis.",
+      "true_label": "REFUTES",
+      "predicted_label": "REFUTES",
+      "confidence": 0.9973
+    },
+    {
+      "claim_id": 53,
+      "claim": "ALDH1 expression is associated with poorer prognosis in breast cancer.",
+      "evidence_snippet": "In a series of 577 breast carcinomas, expression of ALDH1 detected by immunostaining correlated with poor prognosis.",
+      "true_label": "SUPPORTS",
+      "predicted_label": "SUPPORTS",
+      "confidence": 0.9932
+    }
+  ]
+}
